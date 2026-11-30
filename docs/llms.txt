@@ -1,0 +1,7 @@
+# Asana: update a task status and download the record
+
+A prompt builds a public page with three Asana tasks, and a download when a status changes.
+
+Product: https://noca.ai/integrations/asana/
+Source: https://github.com/diom-noca/asana-demo
+Organization: https://noca.ai/llms.txt

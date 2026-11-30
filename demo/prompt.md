@@ -1,0 +1,1 @@
+Create a public page that shows a Asana task list. Prefill three fictional tasks for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live Asana account. No login.
